@@ -1,0 +1,1 @@
+web: “UI (detalhe) — não contém regras de negócio”

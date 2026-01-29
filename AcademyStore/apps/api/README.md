@@ -1,0 +1,1 @@
+api: “Entrega casos de uso via HTTP (detalhe) — não contém regras de negócio”
